@@ -1,0 +1,15 @@
+../Core/Src/vl53l1x.c:59:26:wr_byte	1
+../Core/Src/vl53l1x.c:65:26:wr_word	1
+../Core/Src/vl53l1x.c:72:26:wr_dword	1
+../Core/Src/vl53l1x.c:84:26:rd_byte	1
+../Core/Src/vl53l1x.c:90:26:rd_word	2
+../Core/Src/vl53l1x.c:101:26:set_distance_mode	2
+../Core/Src/vl53l1x.c:122:26:set_timing_budget	16
+../Core/Src/vl53l1x.c:157:26:set_intermeasurement_ms	3
+../Core/Src/vl53l1x.c:171:19:VL53L1X_ClearInterrupt	3
+../Core/Src/vl53l1x.c:179:19:VL53L1X_StartRanging	3
+../Core/Src/vl53l1x.c:187:19:VL53L1X_StopRanging	3
+../Core/Src/vl53l1x.c:195:26:fail_init	2
+../Core/Src/vl53l1x.c:203:19:VL53L1X_CheckForDataReady	6
+../Core/Src/vl53l1x.c:219:19:VL53L1X_ReadResult	7
+../Core/Src/vl53l1x.c:247:19:VL53L1X_Init	26

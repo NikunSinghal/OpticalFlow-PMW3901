@@ -1,0 +1,9 @@
+../USB_DEVICE/App/usbd_cdc_if.c:155:15:CDC_Init_FS	8	static
+../USB_DEVICE/App/usbd_cdc_if.c:169:15:CDC_DeInit_FS	4	static
+../USB_DEVICE/App/usbd_cdc_if.c:186:15:CDC_Control_FS	16	static
+../USB_DEVICE/App/usbd_cdc_if.c:267:15:CDC_Receive_FS	32	static
+../USB_DEVICE/App/usbd_cdc_if.c:332:9:CDC_Transmit_FS	24	static
+../USB_DEVICE/App/usbd_cdc_if.c:361:15:CDC_TransmitCplt_FS	32	static
+../USB_DEVICE/App/usbd_cdc_if.c:373:6:CDC_IsTxBusy_FS	16	static
+../USB_DEVICE/App/usbd_cdc_if.c:382:18:CDC_GetStreamMode_FS	4	static
+../USB_DEVICE/App/usbd_cdc_if.c:387:6:CDC_SetStreamMode_FS	16	static
